@@ -1,0 +1,5 @@
+{
+  "name": "Block Fit",
+  "description": "A block placement puzzle game where you fill a 20x20 grid to clear rows and columns.",
+  "requestFramePermissions": []
+}
